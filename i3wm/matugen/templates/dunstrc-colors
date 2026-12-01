@@ -1,8 +1,9 @@
 [global]
     follow = keyboard
-    width = 300
-    height = 240
-    offset = 10x10
+    width = 400
+    height = 300
+    origin = top-center
+    offset = 0x10
     scale = 0
     notification_limit = 0
     progress_bar = true
@@ -13,12 +14,12 @@
     indicate_hidden = yes
     transparency = 1
     separator_height = 2
-    padding = 8
-    horizontal_padding = 8
+    padding = 12
+    horizontal_padding = 12
     text_icon_padding = 0
     frame_width = 1
     sort = yes
-    font = FiraCode 12
+    font = FiraCode 14
     line_height = 0
     markup = full
     format = "<b>%s</b>\n%b"
@@ -32,7 +33,7 @@
     show_indicators = yes
     icon_position = left
     min_icon_size = 0
-    max_icon_size = 32
+    max_icon_size = 40
     icon_path = /usr/share/icons/Papirus-Dark/48x48/actions/:/usr/share/icons/Papirus-Dark/48x48/apps/:/usr/share/icons/Papirus-Dark/48x48/devices/:/usr/share/icons/Papirus-Dark/48x48/emblems/:/usr/share/icons/Papirus-Dark/48x48/emotes/:/usr/share/icons/Papirus-Dark/48x48/mimetypes/:/usr/share/icons/Papirus-Dark/48x48/places/:/usr/share/icons/Papirus-Dark/48x48/status/
     sticky_history = yes
     history_length = 10
