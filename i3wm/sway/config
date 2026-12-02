@@ -162,8 +162,10 @@ bindsym XF86Sleep exec systemctl suspend
 bindsym $mod+Ctrl+Shift+x exec systemctl suspend
 bindsym $mod+Shift+x exec loginctl lock-session
 
-bindsym Print exec python $HOME/Documents/VRCProjects/VRCControls/screenshot.py -r
-bindsym XF86Calculator exec python $HOME/Documents/VRCProjects/VRCControls/screenshot.py -r
+bindsym Print exec python $HOME/Documents/scripts/screenshot.py -r
+bindsym $mod+Print exec python $HOME/Documents/scripts/screenshot.py -r --extract chinese
+bindsym XF86Calculator exec python $HOME/Documents/scripts/screenshot.py -r
+bindsym $mod+XF86Calculator exec python $HOME/Documents/scripts/screenshot.py -r --extract chinese
 
 bindsym Ctrl+space exec dunstctl close
 bindsym Ctrl+Shift+space exec dunstctl close-all
@@ -207,7 +209,7 @@ exec --no-startup-id gammastep
 exec --no-startup-id fcitx5
 exec --no-startup-id dropbox
 exec --no-startup-id dunst
-exec --no-startup-id random-gen-wallpaper.sh
+# exec --no-startup-id random-gen-wallpaper.sh
 
 # exec "~/.bin/auto_exit_fullscreen.sh"
 # exec "~/.bin/auto_focus_workspace.sh"
@@ -224,3 +226,5 @@ exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
+
+exec "systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP; systemctl --user start sway-session.target"
