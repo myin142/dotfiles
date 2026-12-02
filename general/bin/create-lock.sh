@@ -12,5 +12,5 @@ if [ ! -f "$INPUT" ]; then
     exit 1
 fi
 
-magick convert -filter Gaussian -resize 20% -blur 0x2.5 -resize 500% "$INPUT" /tmp/lockscreen-blur.png
-magick convert /tmp/lockscreen-blur.png \( +clone -fill "rgba(0,0,0,0.5)" -draw "color 0,0 reset" \) -composite $HOME/.lockscreen.png
+magick convert -filter Gaussian -resize 20% -blur 0x5 -resize 500% "$INPUT" /tmp/lockscreen-blur.png
+magick convert /tmp/lockscreen-blur.png \( +clone -fill "rgba(0,0,0,0.7)" -draw "color 0,0 reset" \) -composite $HOME/.lockscreen.png
